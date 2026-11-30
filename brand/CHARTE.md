@@ -67,3 +67,6 @@ Rotation recommandée **carrusel → texto → personalizado**, une publication 
 ## 7. À valider / évolutions possibles
 - Photos de personnes et vues d'Alicante (style de tes anciens posts, générées par IA) : à ajouter comme variante `photo` si tu veux les garder.
 - Confirmer le handle `@kndigia` (le README du site le signale comme à vérifier).
+
+## 7 bis. Vidéos / Reels (1080×1920)
+Couvertures et cartes finales : `brand/videos.json` → `node brand/build-video.mjs` → `brand/out/videos/`. Texte dans la bande centrale (la miniature de grille est un recadrage 4:5), bas de l'image (≈ 300 px) libre pour l'interface Instagram. Version « Navidad » avec guirlande d'ampoules aux couleurs du logo, jamais en dehors de décembre. Procédure complète : `brand/VIDEOS.md`, `brand/ELEVENLABS.md`, `brand/VEO-PROMPTS.md`.

@@ -1,0 +1,13 @@
+{
+  "_info": "Couvertures et carte finale des micro-vidéos (1080x1920). Générées par: node brand/build-video.mjs -> brand/out/videos/",
+  "covers": [
+    {"id": "v1-lunes", "week": "Semana 1", "theme": "dark", "motif": "a", "title": "Lunes, 9:00 *¿Cuál prefieres?*", "sub": "Sin automatizar o con automatización"},
+    {"id": "v2-papa-noel", "week": "Semana 2", "theme": "color", "color": "pink", "motif": "b", "lights": true, "title": "Carta a *Papá Noel* de una pyme", "sub": "Tres deseos que sí se cumplen"},
+    {"id": "v3-duermes", "week": "Semana 3", "theme": "dark", "motif": "c", "lights": true, "title": "Mientras tú *duermes*", "sub": "Tu asistente sigue atendiendo · Simulación"},
+    {"id": "v4-propositos", "week": "Semana 4", "theme": "color", "color": "purple", "motif": "a", "lights": true, "title": "Propósitos 2027 que *sí se cumplen*", "sub": "Con un plan, no con fuerza de voluntad"}
+  ],
+  "end": [
+    {"id": "carta-final", "color": "blue", "title": "¿Lo vemos *juntos*?", "sub": "Te decimos, sin rodeos, qué puedes automatizar ya.", "cta": "Reserva tu llamada gratuita"},
+    {"id": "carta-final-navidad", "color": "purple", "lights": true, "title": "*Feliz Navidad* desde Alicante", "sub": "Empieza 2027 con procesos que trabajan solos.", "cta": "Reserva tu llamada gratuita"}
+  ]
+}

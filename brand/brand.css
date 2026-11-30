@@ -157,3 +157,17 @@ h1 em{font-style:normal}
 .sl .body{font-size:44px}
 .ex p,.tip p{font-size:38px}
 .sl h2{font-size:88px}
+
+/* ---------- Reels / vidéos (1080×1920) ----------
+   Zones de sécurité : texte dans le centre (miniature de grille 4:5 = bande centrale 1350 px),
+   bas ≈ 340 px réservé à l'interface Instagram. */
+.post.reel{height:1920px}
+.reel .top{margin-top:150px}
+.reel .main{padding:0 0 40px}
+.reel .foot{margin-bottom:300px}
+.reel .main h1{--size:150px}
+.reel .logo-big{height:240px;width:auto;display:block;margin-bottom:10px}
+.reel.end .main{align-items:flex-start;gap:34px}
+.reel.end h1{--size:136px}
+.reel .cta{font-size:46px;padding:34px 50px}
+.lights{position:absolute;left:0;top:0;width:1080px;height:260px;z-index:4;pointer-events:none}

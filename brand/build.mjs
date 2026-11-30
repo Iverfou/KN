@@ -62,7 +62,7 @@ for (const p of cal.posts) {
   await pg.evaluate(() => document.fonts.ready);
   await pg.locator('.post').screenshot({ path: path.join(dir, 'out', `${p.date}-${p.id}.png`) });
   // contrôle débordement : le contenu ne doit pas dépasser le cadre
-  const over = await pg.evaluate(() => { const m = document.querySelector('.main'), f = document.querySelector('.foot'); return m.scrollHeight > m.clientHeight + 2 || m.getBoundingClientRect().bottom > f.getBoundingClientRect().top + 2; });
+  const over = await pg.evaluate(() => { const m = document.querySelector('.main'), f = document.querySelector('.foot'); return m.scrollHeight > m.clientHeight + 2 || (f.offsetParent && m.getBoundingClientRect().bottom > f.getBoundingClientRect().top + 2); });
   if (over) console.warn('⚠ débordement probable:', p.id);
   await pg.close();
   const d = new Date(p.date + 'T12:00:00');

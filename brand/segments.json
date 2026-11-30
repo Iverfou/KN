@@ -1,0 +1,241 @@
+{
+  "_info": "Biblioteca por sector. Una entrada del calendario puede ser {id,date,time,segment,scene,idea}; build.mjs completa título, subtítulo, pilar y leyenda desde 'ideas' y la foto desde 'scenes'. Los campos explícitos del calendario tienen prioridad.",
+  "segments": {
+    "inmigracion": {
+      "name": "Abogados y gestorías de extranjería / inmigración",
+      "audience": "Despachos con muchos expedientes, documentos y plazos; clientes que llegan de otros países",
+      "pains": [
+        "Montañas de papeles y documentos pendientes",
+        "Plazos que no pueden fallar",
+        "Clientes con dudas en varios idiomas"
+      ],
+      "scenes": {
+        "a": {
+          "canva": "MAHca6IyGJI",
+          "link": "https://www.canva.com/M/MAHca6IyGJI",
+          "file": "inmigracion-a.jpg",
+          "desc": "Abogada recibe a una pareja con sus documentos, carpetas apiladas",
+          "idea": 0
+        },
+        "b": {
+          "canva": "MAHca7yPhPc",
+          "link": "https://www.canva.com/M/MAHca7yPhPc",
+          "file": "inmigracion-b.jpg",
+          "desc": "Gestor da la mano a una familia extranjera, carpetas y pasaporte sobre la mesa",
+          "idea": 1
+        },
+        "c": {
+          "canva": "MAHca6ypKkI",
+          "link": "https://www.canva.com/M/MAHca6ypKkI",
+          "file": "inmigracion-c.jpg",
+          "desc": "Primer plano de manos entregando una carpeta y un pasaporte, pilas de expedientes",
+          "idea": 0
+        },
+        "d": {
+          "canva": "MAHca3ik7EY",
+          "link": "https://www.canva.com/M/MAHca3ik7EY",
+          "file": "inmigracion-d.jpg",
+          "desc": "Asesora recibe en la puerta a una viajera recién llegada con maleta",
+          "idea": 2
+        }
+      },
+      "ideas": [
+        {
+          "pillar": "Inmigración",
+          "title": "Menos papeleo, más expedientes resueltos",
+          "sub": "Automatizamos la recogida de documentos y el seguimiento de cada caso.",
+          "caption": "Detrás de cada expediente hay una persona esperando una respuesta. 📂\n\nAutomatizamos la recogida de documentos, los avisos de plazos y el seguimiento de cada caso, para que tu despacho dedique el tiempo a lo que importa: asesorar.\n\nCuéntanos cómo trabajas (link en bio)."
+        },
+        {
+          "pillar": "Inmigración",
+          "title": "Ningún plazo se te escapa",
+          "sub": "Avisos automáticos de documentos pendientes y fechas clave.",
+          "caption": "Un plazo olvidado puede costar muy caro. ⏰\n\nCon avisos automáticos de documentos pendientes y fechas clave, cada expediente avanza sin depender de la memoria de nadie.\n\nReserva tu llamada gratuita (link en bio)."
+        },
+        {
+          "pillar": "Inmigración",
+          "title": "Atiende a cada cliente en su idioma",
+          "sub": "Respuestas inmediatas, en español, français o English.",
+          "caption": "Quien llega a un país nuevo tiene muchas dudas, y a menudo en otro idioma. 🌍\n\nUn asistente de IA responde al momento, recoge la información inicial y te pasa el caso listo para trabajar.\n\nHablemos (link en bio)."
+        }
+      ]
+    },
+    "formacion": {
+      "name": "Centros de formación y escuelas de idiomas",
+      "audience": "Academias y escuelas con matrículas, horarios, avisos y seguimiento de alumnos",
+      "pains": [
+        "Preguntas repetidas de futuros alumnos",
+        "Gestión administrativa que resta tiempo a enseñar",
+        "Seguimiento de matrículas y renovaciones"
+      ],
+      "scenes": {
+        "a": {
+          "canva": "MAHcayGyVK4",
+          "link": "https://www.canva.com/M/MAHcayGyVK4",
+          "file": "formacion-a.jpg",
+          "desc": "Profesor en la pizarra con alumnos de espaldas en primer plano",
+          "idea": 1
+        },
+        "b": {
+          "canva": "MAHcayzw0yE",
+          "link": "https://www.canva.com/M/MAHcayzw0yE",
+          "file": "formacion-b.jpg",
+          "desc": "Grupo internacional de alumnos adultos riendo en una escuela de idiomas",
+          "idea": 2
+        },
+        "c": {
+          "canva": "MAHcazUQFao",
+          "link": "https://www.canva.com/M/MAHcazUQFao",
+          "file": "formacion-c.jpg",
+          "desc": "Formadora ayuda a un alumno con el portátil",
+          "idea": 1
+        },
+        "d": {
+          "canva": "MAHca81cd2E",
+          "link": "https://www.canva.com/M/MAHca81cd2E",
+          "file": "formacion-d.jpg",
+          "desc": "Recepción de una academia: administrativa matricula a un nuevo alumno",
+          "idea": 0
+        }
+      },
+      "ideas": [
+        {
+          "pillar": "Formación",
+          "title": "Matrículas sin esperas",
+          "sub": "Un asistente de IA responde dudas e inscribe alumnos 24/7.",
+          "caption": "Quien duda entre dos academias se queda con la que responde antes. 🎓\n\nUn asistente de IA contesta las preguntas habituales, recoge los datos y gestiona la preinscripción a cualquier hora.\n\nReserva tu llamada gratuita (link en bio)."
+        },
+        {
+          "pillar": "Formación",
+          "title": "Más tiempo para enseñar",
+          "sub": "Automatiza avisos, recordatorios y tareas administrativas.",
+          "caption": "Tu valor está en el aula, no en el Excel. 📚\n\nAutomatizamos avisos, recordatorios y gestión administrativa para que tu equipo dedique el tiempo a los alumnos.\n\nCuéntanos tu caso (link en bio)."
+        },
+        {
+          "pillar": "Formación",
+          "title": "Cada alumno, bien acompañado",
+          "sub": "Seguimiento automático desde la matrícula hasta la renovación.",
+          "caption": "Un buen seguimiento retiene alumnos. 🤝\n\nDesde la primera consulta hasta la renovación, cada alumno recibe el mensaje justo en el momento adecuado.\n\nHablemos (link en bio)."
+        }
+      ]
+    },
+    "hoteles": {
+      "name": "Hoteles y alojamientos",
+      "audience": "Hoteles, hostales y apartamentos turísticos con recepción, reservas, equipo y huéspedes de muchos países",
+      "pains": [
+        "Consultas y reservas fuera de horario",
+        "Equipo saturado en recepción",
+        "Huéspedes que escriben en varios idiomas"
+      ],
+      "scenes": {
+        "a": {
+          "canva": "MAHca0MSrlc",
+          "link": "https://www.canva.com/M/MAHca0MSrlc",
+          "file": "hoteles-a.jpg",
+          "desc": "Directora recibe a una pareja con maletas en la recepción de un hotel mediterráneo",
+          "idea": 0
+        },
+        "b": {
+          "canva": "MAHcaxlqLjE",
+          "link": "https://www.canva.com/M/MAHcaxlqLjE",
+          "file": "hoteles-b.jpg",
+          "desc": "Director con tablet coordina al equipo de sala en la terraza",
+          "idea": 1
+        },
+        "c": {
+          "canva": "MAHca2ST-LI",
+          "link": "https://www.canva.com/M/MAHca2ST-LI",
+          "file": "hoteles-c.jpg",
+          "desc": "Recepcionista atiende a un huésped en un lobby luminoso",
+          "idea": 2
+        },
+        "d": {
+          "canva": "MAHcayyKrDg",
+          "link": "https://www.canva.com/M/MAHcayyKrDg",
+          "file": "hoteles-d.jpg",
+          "desc": "Director con tablet junto al chef y un camarero en el desayuno",
+          "idea": 1
+        }
+      },
+      "ideas": [
+        {
+          "pillar": "Hoteles",
+          "title": "Reservas y consultas, 24/7",
+          "sub": "Tu hotel responde a cualquier hora, en el idioma del huésped.",
+          "caption": "El huésped reserva donde le responden primero. 🏨\n\nUn asistente de IA atiende consultas y reservas a cualquier hora y en varios idiomas, y pasa a tu equipo lo que requiere trato humano.\n\nReserva tu llamada gratuita (link en bio)."
+        },
+        {
+          "pillar": "Hoteles",
+          "title": "Tu equipo, centrado en el huésped",
+          "sub": "Menos tareas repetitivas en recepción, más atención de verdad.",
+          "caption": "La mejor hospitalidad es tener tiempo para las personas. 🛎️\n\nAutomatizamos las tareas repetitivas de recepción y coordinación para que tu equipo se centre en el huésped.\n\nHablemos (link en bio)."
+        },
+        {
+          "pillar": "Hoteles",
+          "title": "Coordina tu equipo sin llamadas",
+          "sub": "Avisos y tareas organizados automáticamente por turno.",
+          "caption": "Cada turno sabe lo que toca, sin cadenas de mensajes. ✅\n\nOrganizamos avisos e incidencias de forma automática, para que la información llegue a quien debe, cuando debe.\n\nCuéntanos tu caso (link en bio)."
+        }
+      ]
+    },
+    "inmobiliaria": {
+      "name": "Inmobiliarias, reformas y seguros",
+      "audience": "Agencias inmobiliarias, empresas de reformas y corredurías de seguros con muchos datos de clientes y propiedades",
+      "pains": [
+        "Información que se pierde entre llamadas, correos y notas",
+        "Leads de compra/alquiler sin seguimiento",
+        "Renovaciones y pólizas que se olvidan"
+      ],
+      "scenes": {
+        "a": {
+          "canva": "MAHca7-R7xA",
+          "link": "https://www.canva.com/M/MAHca7-R7xA",
+          "file": "inmobiliaria-a.jpg",
+          "desc": "Agente muestra un piso en reforma a una pareja y anota los detalles en una tablet",
+          "idea": 0
+        },
+        "b": {
+          "canva": "MAHca5s96Ss",
+          "link": "https://www.canva.com/M/MAHca5s96Ss",
+          "file": "inmobiliaria-b.jpg",
+          "desc": "Asesor de seguros revisa pólizas y firma con una pareja",
+          "idea": 2
+        },
+        "c": {
+          "canva": "MAHca2GneZg",
+          "link": "https://www.canva.com/M/MAHca2GneZg",
+          "file": "inmobiliaria-c.jpg",
+          "desc": "Agente entrega las llaves a una pareja feliz frente al edificio",
+          "idea": 1
+        },
+        "d": {
+          "canva": "MAHcayqqiDM",
+          "link": "https://www.canva.com/M/MAHcayqqiDM",
+          "file": "inmobiliaria-d.jpg",
+          "desc": "Jefe de obra con casco documenta la reforma con una tablet",
+          "idea": 0
+        }
+      },
+      "ideas": [
+        {
+          "pillar": "Inmobiliaria y seguros",
+          "title": "Ninguna información se pierde",
+          "sub": "Datos de clientes, visitas y reformas, centralizados automáticamente.",
+          "caption": "Una nota perdida es un cliente perdido. 🏠\n\nCentralizamos automáticamente los datos de clientes, visitas y reformas para que nada se quede en una libreta o en un WhatsApp.\n\nReserva tu llamada gratuita (link en bio)."
+        },
+        {
+          "pillar": "Inmobiliaria y seguros",
+          "title": "Cada lead, con seguimiento",
+          "sub": "Compra, alquiler o reforma: respuesta rápida y recordatorios automáticos.",
+          "caption": "Quien pregunta hoy decide esta semana. 🔑\n\nCon respuesta inmediata y recordatorios automáticos, cada contacto avanza hasta la visita o la firma.\n\nHablemos (link en bio)."
+        },
+        {
+          "pillar": "Inmobiliaria y seguros",
+          "title": "Pólizas y renovaciones sin olvidos",
+          "sub": "Avisos automáticos antes de cada vencimiento.",
+          "caption": "La renovación que se olvida es un cliente que se va. 🛡️\n\nAvisos automáticos antes de cada vencimiento y seguimiento de cada póliza, sin trabajo manual.\n\nCuéntanos tu caso (link en bio)."
+        }
+      ]
+    }
+  }
+}

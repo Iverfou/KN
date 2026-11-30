@@ -42,6 +42,9 @@ Reprend le style de tes posts existants (« Libera tiempo productivo », « Gest
 - Photos : IA, réalistes, golden hour, Alicante, **sans texte ni logo dans l'image**, sujet dans les 2/3 supérieurs, tiers inférieur calme. Fichiers dans `brand/photos/` (≥ 1080×1350), nommés comme le champ `photo` de `calendar.json`.
 - Activer l'étiquette « Contenu IA » d'Instagram.
 
+## 4 ter. Cibles (photos « où le prospect se reconnaît »)
+Pour que les prospects se voient dans les posts, la bibliothèque `brand/segments.json` / `brand/BIBLIOTECA.md` couvre 4 secteurs, avec 4 scènes photo et des idées de texte chacun : **abogados / gestorías de inmigración**, **centros de formación y escuelas de idiomas**, **hoteles**, **inmobiliarias / reformas / seguros**. Une entrée de calendrier `{id, date, time, segment, scene}` suffit : titre, sous-titre, pilier et légende viennent du segment (idée `idea` modifiable), les champs explicites priment.
+
 ## 5. Rythme éditorial
 - 1 publication **tous les 2 jours**.
 - Piliers à alterner : Método · Servicio · Oferta · Diagnóstico · Ventas · Cercanía · Cierre/Temporada. Max. 2 posts « Oferta/CTA » sur 7.

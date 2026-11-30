@@ -9,6 +9,15 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const cal = JSON.parse(readFileSync(path.join(dir, 'calendar.json'), 'utf8'));
+const lib = JSON.parse(readFileSync(path.join(dir, 'segments.json'), 'utf8')).segments;
+// Une entrée {segment, scene, idea} hérite du thème photo, de la photo et des textes du segment (les champs explicites priment)
+cal.posts = cal.posts.map(p => {
+  if (!p.segment) return p;
+  const s = lib[p.segment], sc = s.scenes[p.scene], idea = s.ideas[p.idea ?? sc.idea];
+  const q = { theme: 'photo', photo: sc.file, ...idea, ...p };
+  if (!q.size) { const n = q.title.replace(/\*/g, '').length; q.size = n <= 24 ? 138 : n <= 34 ? 112 : 96; }
+  return q;
+});
 mkdirSync(path.join(dir, 'out'), { recursive: true });
 mkdirSync(path.join(dir, 'html'), { recursive: true });
 

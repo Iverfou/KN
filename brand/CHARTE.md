@@ -45,6 +45,14 @@ Reprend le style de tes posts existants (« Libera tiempo productivo », « Gest
 ## 4 ter. Cibles (photos « où le prospect se reconnaît »)
 Pour que les prospects se voient dans les posts, la bibliothèque `brand/segments.json` / `brand/BIBLIOTECA.md` couvre 4 secteurs, avec 4 scènes photo et des idées de texte chacun : **abogados / gestorías de inmigración**, **centros de formación y escuelas de idiomas**, **hoteles**, **inmobiliarias / reformas / seguros**. Une entrée de calendrier `{id, date, time, segment, scene}` suffit : titre, sous-titre, pilier et légende viennent du segment (idée `idea` modifiable), les champs explicites priment.
 
+## 4 quater. Carrousels
+- Entrée de calendrier avec `slides` : `[{title, text}, …]` (4 à 5 recommandé) + `title`/`sub` (couverture), `cta`, `endTitle`/`endSub`, `caption`.
+- Structure fixe : **couverture** (thème sombre ou aplat, titre 132 px, tag du pilier, « Desliza → ») → **diapositives numérotées** (fond crème, grand chiffre coloré 01…05, titre Oswald, texte DM Sans 44 px) → **diapositive finale** (aplat, CTA « Reserva tu llamada gratuita »).
+- Une idée par diapositive ; la couverture doit donner envie de balayer (liste chiffrée, « N señales de… », « N pasos »). Publier les PNG de `brand/out/<id>/` dans l'ordre 01, 02, 03…
+
+## 4 quinquies. Rotation des formats
+Rotation recommandée **carrusel → texto → personalizado**, une publication tous les 2 jours (`rotation` dans `calendar.json`, résultat dans `brand/ROTACION.md`). Les carrousels servent l'engagement (enregistrements, partages) ; les posts personnalisés montrent le prospect dans la scène ; les posts texte (visuel unique) portent un message ou l'offre.
+
 ## 5. Rythme éditorial
 - 1 publication **tous les 2 jours**.
 - Piliers à alterner : Método · Servicio · Oferta · Diagnóstico · Ventas · Cercanía · Cierre/Temporada. Max. 2 posts « Oferta/CTA » sur 7.

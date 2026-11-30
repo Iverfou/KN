@@ -236,7 +236,150 @@
       "layout": "none",
       "cta": "Reserva tu llamada gratuita",
       "caption": "El mejor momento para planificar el año es antes de que empiece. ✨\n\nReserva tu llamada gratuita y llega a enero con un plan claro de qué automatizar.\n\n👉 kndigital.es (link en bio)"
+    },
+    {
+      "id": "c1-cinco-tareas",
+      "type": "carousel",
+      "pillar": "Guía",
+      "theme": "dark",
+      "motif": "a",
+      "title": "5 tareas que tu pyme debería *automatizar* ya",
+      "sub": "Guarda este carrusel y marca cuántas haces a mano.",
+      "slides": [
+        {
+          "title": "Responder siempre *lo mismo*",
+          "text": "Preguntas frecuentes por correo, WhatsApp o web: un asistente de IA las contesta al momento."
+        },
+        {
+          "title": "Agendar *citas*",
+          "text": "Que el cliente reserve solo y reciba recordatorios, sin ida y vuelta de mensajes."
+        },
+        {
+          "title": "Copiar datos de *un sitio a otro*",
+          "text": "Formularios, correos y hojas de cálculo conectados: se acabó teclear dos veces."
+        },
+        {
+          "title": "Seguir a *cada lead*",
+          "text": "Cada contacto nuevo se registra y recibe seguimiento automático."
+        },
+        {
+          "title": "Informes y *recordatorios*",
+          "text": "Resúmenes semanales y avisos de plazos sin que nadie tenga que acordarse."
+        }
+      ],
+      "endColor": "blue",
+      "caption": "5 tareas que casi todas las pymes hacen a mano… y no hace falta. 👇\n\n1. Responder siempre lo mismo\n2. Agendar citas\n3. Copiar datos de un sitio a otro\n4. Seguir a cada lead\n5. Informes y recordatorios\n\nGuarda el carrusel y cuenta cuántas haces tú. ¿Cuál te quita más tiempo? Cuéntanoslo en una llamada gratuita (link en bio).",
+      "cta": "Reserva tu llamada gratuita",
+      "endTitle": "¿Cuál te quita *más tiempo*?",
+      "endSub": "Cuéntanoslo en una llamada gratuita y te decimos por dónde empezar."
+    },
+    {
+      "id": "c2-auditoria-4-pasos",
+      "type": "carousel",
+      "pillar": "Método",
+      "theme": "color",
+      "motif": "b",
+      "title": "Audita tus procesos en *4 pasos*",
+      "sub": "Antes de elegir ninguna herramienta.",
+      "slides": [
+        {
+          "title": "*Mapea* cada paso",
+          "text": "Anota cómo se hace hoy una tarea, de principio a fin, tal como es de verdad."
+        },
+        {
+          "title": "*Mide* el esfuerzo",
+          "text": "Cuánto tiempo lleva, cuántas veces se repite y quién la hace."
+        },
+        {
+          "title": "*Simplifica* primero",
+          "text": "Elimina pasos duplicados y esperas antes de pensar en tecnología."
+        },
+        {
+          "title": "*Automatiza* lo que queda",
+          "text": "Ahora sí: ya sabes qué problema resuelve cada herramienta."
+        }
+      ],
+      "endColor": "purple",
+      "caption": "Automatizar sin auditar es construir sobre arena. 🧭\n\nLos 4 pasos que seguimos antes de tocar ninguna herramienta:\n1. Mapear\n2. Medir\n3. Simplificar\n4. Automatizar\n\nGuárdalo para tu próxima revisión de procesos. ¿Lo hacemos juntos? (link en bio)",
+      "cta": "Reserva tu llamada gratuita",
+      "color": "purple",
+      "endTitle": "¿Lo hacemos *juntos*?",
+      "endSub": "Te ayudamos a mapear tus procesos en una llamada gratuita."
+    },
+    {
+      "id": "c3-despachos-senales",
+      "type": "carousel",
+      "pillar": "Inmigración",
+      "theme": "dark",
+      "motif": "c",
+      "title": "¿Tu despacho necesita *automatizar*? 4 señales",
+      "sub": "Abogados y gestorías de extranjería: ¿cuántas te suenan?",
+      "slides": [
+        {
+          "title": "Persigues *documentos*",
+          "text": "Correos y WhatsApp para pedir lo mismo una y otra vez a cada cliente."
+        },
+        {
+          "title": "Los plazos viven en *la memoria*",
+          "text": "Si depende de que alguien se acuerde, algún día fallará."
+        },
+        {
+          "title": "Cada cliente pregunta *lo mismo*",
+          "text": "Y a menudo en otro idioma, a cualquier hora."
+        },
+        {
+          "title": "El expediente está *repartido*",
+          "text": "Correo, carpetas, notas y hojas de cálculo: nadie tiene la foto completa."
+        }
+      ],
+      "endColor": "green",
+      "caption": "Detrás de cada expediente hay una persona esperando una respuesta. 📂\n\n4 señales de que tu despacho puede ganar horas:\n1. Persigues documentos\n2. Los plazos viven en la memoria\n3. Cada cliente pregunta lo mismo\n4. El expediente está repartido\n\nSi te suenan, hablemos: llamada gratuita (link en bio).",
+      "cta": "Reserva tu llamada gratuita",
+      "endTitle": "Recupera *horas* en tu despacho",
+      "endSub": "Hablamos de tu caso en una llamada gratuita, sin compromiso."
+    },
+    {
+      "id": "c4-hoteles-senales",
+      "type": "carousel",
+      "pillar": "Hoteles",
+      "theme": "color",
+      "motif": "a",
+      "title": "4 señales de que tu hotel *pierde tiempo* en recepción",
+      "sub": "Hoteles y alojamientos: ¿cuántas reconoces?",
+      "slides": [
+        {
+          "title": "Respondes *lo mismo* a cada huésped",
+          "text": "Horarios, parking, wifi, desayuno: las mismas preguntas todos los días."
+        },
+        {
+          "title": "Consultas *fuera de horario*",
+          "text": "Quien escribe de noche reserva donde le responden primero."
+        },
+        {
+          "title": "El equipo se pasa avisos *por WhatsApp*",
+          "text": "La información se pierde entre turnos."
+        },
+        {
+          "title": "Huéspedes en *idiomas* que no dominas",
+          "text": "Un asistente de IA responde en español, français o English."
+        }
+      ],
+      "endColor": "blue",
+      "caption": "El huésped reserva donde le responden primero. 🏨\n\n4 señales de que tu recepción puede respirar:\n1. Respondes lo mismo a cada huésped\n2. Consultas fuera de horario\n3. Avisos por WhatsApp entre turnos\n4. Huéspedes en idiomas que no dominas\n\nReserva tu llamada gratuita (link en bio).",
+      "cta": "Reserva tu llamada gratuita",
+      "color": "orange",
+      "endTitle": "Más tiempo para *tus huéspedes*",
+      "endSub": "Te contamos cómo en una llamada gratuita, sin compromiso."
     }
   ],
-  "hashtags": "#KNDigital #InteligenciaArtificial #Automatización #PYMES #Alicante #TransformaciónDigital #IAparaNegocios"
+  "hashtags": "#KNDigital #InteligenciaArtificial #Automatización #PYMES #Alicante #TransformaciónDigital #IAparaNegocios",
+  "rotation": {
+    "start": "2026-12-02",
+    "everyDays": 2,
+    "pattern": [
+      "carrusel",
+      "texto",
+      "personalizado"
+    ]
+  }
 }

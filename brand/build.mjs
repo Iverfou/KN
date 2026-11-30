@@ -1,5 +1,6 @@
-// Génère les visuels Instagram (PNG 1080×1350) + CALENDRIER.md depuis brand/calendar.json
+// Génère les visuels Instagram (PNG 1080×1350), CALENDARIO.md et ROTACION.md depuis brand/calendar.json
 // Usage: node brand/build.mjs   (nécessite playwright, déjà installé dans l'environnement)
+// Formats : texto (visuel unique), personalizado (thème photo, via segments.json), carrusel (champ "slides")
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -10,6 +11,7 @@ const { chromium } = require('playwright');
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const cal = JSON.parse(readFileSync(path.join(dir, 'calendar.json'), 'utf8'));
 const lib = JSON.parse(readFileSync(path.join(dir, 'segments.json'), 'utf8')).segments;
+
 // Une entrée {segment, scene, idea} hérite du thème photo, de la photo et des textes du segment (les champs explicites priment)
 cal.posts = cal.posts.map(p => {
   if (!p.segment) return p;
@@ -18,11 +20,14 @@ cal.posts = cal.posts.map(p => {
   if (!q.size) { const n = q.title.replace(/\*/g, '').length; q.size = n <= 24 ? 138 : n <= 34 ? 112 : 96; }
   return q;
 });
+const format = p => (p.slides ? 'carrusel' : p.theme === 'photo' ? 'personalizado' : 'texto');
 mkdirSync(path.join(dir, 'out'), { recursive: true });
 mkdirSync(path.join(dir, 'html'), { recursive: true });
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const title = s => esc(s).replace(/\*(.+?)\*/g, '<em>$1</em>');
+const logo = '../assets/kn-logo.png';
+const NUMCOL = ['blue', 'pink', 'orange', 'green', 'purple'];
 
 function items(p) {
   const it = p.items || [];
@@ -40,12 +45,12 @@ function items(p) {
   }
 }
 
+const wrap = body => `<!doctype html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="../brand.css"></head><body>${body}</body></html>`;
+
 function page(p) {
   const cls = [`post`, `t-${p.theme}`, p.color ? `c-${p.color}` : '', p.accent ? `a-${p.accent}` : ''].join(' ');
-  const logo = '../assets/kn-logo.png';
   const style = p.theme === 'photo' ? ` style="--photo:url('photos/${p.photo}')"` : '';
-  return `<!doctype html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="../brand.css"></head><body>
-<div class="${cls}"${style}>
+  return wrap(`<div class="${cls}"${style}>
   ${p.theme === 'photo' ? '' : `<div class="motif ${p.motif || 'a'}"><i></i><i></i><i></i></div>`}
   <div class="top"><div class="brand"><img src="${logo}" alt=""><b>Digital</b></div><div class="tag">${esc(p.pillar)}</div></div>
   <div class="main">
@@ -55,28 +60,89 @@ function page(p) {
     ${p.cta ? `<div class="cta">${esc(p.cta)}</div>` : ''}
   </div>
   <div class="foot"><div><div class="loc">Consultoría IA · Alicante</div><div class="site">${esc(cal.site)}</div></div><div>${esc(cal.handle)}</div></div>
-</div></body></html>`;
+</div>`);
+}
+
+// ---------- Carrousel : portada + diapositivas numeradas + cierre con CTA ----------
+function slidePages(p) {
+  const n = p.slides.length + 2; // portada + pasos + cierre
+  const counter = i => `<div class="tag">${String(i).padStart(2, '0')}/${String(n).padStart(2, '0')}</div>`;
+  const top = i => `<div class="top"><div class="brand"><img src="${logo}" alt=""><b>Digital</b></div>${counter(i)}</div>`;
+  const motif = m => `<div class="motif ${m}"><i></i><i></i><i></i></div>`;
+  const cover = wrap(`<div class="post t-${p.theme || 'dark'} ${p.color ? 'c-' + p.color : ''} cv">
+  ${motif(p.motif || 'a')}${top(1)}
+  <div class="main"><div class="tag kicker">${esc(p.pillar)}</div><h1 ${p.size ? `style="--size:${p.size}px"` : ''}>${title(p.title)}</h1>${p.sub ? `<p class="sub">${esc(p.sub)}</p>` : ''}</div>
+  <div class="foot"><div class="site">${esc(cal.site)}</div><div class="swipe">Desliza <b>→</b></div></div></div>`);
+  const steps = p.slides.map((s, i) => wrap(`<div class="post t-cream sl c-${NUMCOL[i % 5]}">
+  ${motif(['b', 'c', 'a'][i % 3])}${top(i + 2)}
+  <div class="main"><div class="bignum">${String(i + 1).padStart(2, '0')}</div><h2>${title(s.title)}</h2><p class="body">${esc(s.text)}</p></div>
+  <div class="foot"><div class="site">${esc(cal.site)}</div><div class="swipe">Desliza <b>→</b></div></div></div>`));
+  const end = wrap(`<div class="post t-color c-${p.endColor || 'blue'} cv end">
+  ${motif('c')}${top(n)}
+  <div class="main"><h1 style="--size:112px">${title(p.endTitle || 'Cuéntanos *tu caso*')}</h1><p class="sub">${esc(p.endSub || 'Reserva tu llamada gratuita y te decimos, sin rodeos, qué puedes automatizar ya.')}</p><div class="cta">${esc(p.cta || 'Reserva tu llamada gratuita')}</div></div>
+  <div class="foot"><div><div class="loc">Consultoría IA · Alicante</div><div class="site">${esc(cal.site)}</div></div><div>${esc(cal.handle)}</div></div></div>`);
+  return [cover, ...steps, end];
 }
 
 const browser = await chromium.launch();
 const ctx = await browser.newContext({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1 });
-const days = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'];
-let md = `# Calendario editorial · KN Digital (generado por \`brand/build.mjs\`)\n\n1 publicación cada 2 días · formato 1080×1350 (4:5). Horas = sugerencia a validar con tus estadísticas de Instagram.\n\n`;
-for (const p of cal.posts) {
-  if (p.theme === 'photo' && !existsSync(path.join(dir, 'photos', p.photo))) { console.warn('⏭  photo manquante, post ignoré:', p.id, '→ brand/photos/' + p.photo); md += `## ${p.date} · ${p.time} · ${p.pillar} (⏳ photo à ajouter : \`brand/photos/${p.photo}\`)\n\n**Légende :**\n\n${p.caption}\n\n${cal.hashtags}\n\n---\n\n`; continue; }
-  const f = path.join(dir, 'html', `${p.date}-${p.id}.html`);
-  writeFileSync(f, page(p));
+async function shoot(htmlFile, html, pngFile, id) {
+  writeFileSync(htmlFile, html);
   const pg = await ctx.newPage();
-  await pg.goto(pathToFileURL(f).href);
+  await pg.goto(pathToFileURL(htmlFile).href);
   await pg.evaluate(() => document.fonts.ready);
-  await pg.locator('.post').screenshot({ path: path.join(dir, 'out', `${p.date}-${p.id}.png`) });
+  await pg.locator('.post').screenshot({ path: pngFile });
   // contrôle débordement : le contenu ne doit pas dépasser le cadre
-  const over = await pg.evaluate(() => { const m = document.querySelector('.main'), f = document.querySelector('.foot'); return m.scrollHeight > m.clientHeight + 2 || (f.offsetParent && m.getBoundingClientRect().bottom > f.getBoundingClientRect().top + 2); });
-  if (over) console.warn('⚠ débordement probable:', p.id);
+  const over = await pg.evaluate(() => { const m = document.querySelector('.main'), f = document.querySelector('.foot'); return m.scrollHeight > m.clientHeight + 2 || (f && f.offsetParent && m.getBoundingClientRect().bottom > f.getBoundingClientRect().top + 2); });
+  if (over) console.warn('⚠ débordement probable:', id, path.basename(pngFile));
   await pg.close();
-  const d = new Date(p.date + 'T12:00:00');
-  md += `## ${days[d.getDay()]} ${p.date} · ${p.time} · ${p.pillar}\n![](out/${p.date}-${p.id}.png)\n\n**Visuel :** \`brand/out/${p.date}-${p.id}.png\`\n\n**Légende :**\n\n${p.caption}\n\n${cal.hashtags}\n\n---\n\n`;
+}
+
+const days = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'];
+const stem = p => (p.date ? `${p.date}-${p.id}` : p.id);
+const built = {}; // id -> fichiers PNG (relatifs à brand/)
+let md = `# Calendario editorial · KN Digital (generado por \`brand/build.mjs\`)\n\nFormato 1080×1350 (4:5). Horas = sugerencia a validar con tus estadísticas de Instagram. Orden de publicación sugerido (carrusel · texto · personalizado): ver \`ROTACION.md\`.\n\n`;
+for (const p of cal.posts) {
+  const fmt = format(p);
+  const head = `${p.date ? days[new Date(p.date + 'T12:00:00').getDay()] + ' ' + p.date + ' · ' + (p.time || '') + ' · ' : ''}${fmt.toUpperCase()} · ${p.pillar} · \`${p.id}\``;
+  const cap = `**Leyenda:**\n\n${p.caption}\n\n${cal.hashtags}\n\n---\n\n`;
+  if (p.theme === 'photo' && !existsSync(path.join(dir, 'photos', p.photo))) {
+    console.warn('⏭  photo manquante, post ignoré:', p.id, '→ brand/photos/' + p.photo);
+    built[p.id] = null; md += `## ${head} (⏳ foto pendiente: \`brand/photos/${p.photo}\`)\n\n${cap}`; continue;
+  }
+  if (p.slides) {
+    mkdirSync(path.join(dir, 'out', stem(p)), { recursive: true });
+    const pages = slidePages(p);
+    const files = [];
+    for (let i = 0; i < pages.length; i++) {
+      const nn = String(i + 1).padStart(2, '0');
+      await shoot(path.join(dir, 'html', `${stem(p)}-${nn}.html`), pages[i], path.join(dir, 'out', stem(p), `${nn}.png`), p.id);
+      files.push(`out/${stem(p)}/${nn}.png`);
+    }
+    built[p.id] = files;
+    md += `## ${head}\n${files.map(f => `![](${f})`).join(' ')}\n\n**Diapositivas:** \`brand/out/${stem(p)}/01.png … ${String(pages.length).padStart(2, '0')}.png\` (publicar en este orden)\n\n${cap}`;
+    continue;
+  }
+  await shoot(path.join(dir, 'html', `${stem(p)}.html`), page(p), path.join(dir, 'out', `${stem(p)}.png`), p.id);
+  built[p.id] = [`out/${stem(p)}.png`];
+  md += `## ${head}\n![](out/${stem(p)}.png)\n\n**Visual:** \`brand/out/${stem(p)}.png\`\n\n${cap}`;
 }
 writeFileSync(path.join(dir, 'CALENDARIO.md'), md);
+
+// ---------- Rotation carrousel · texte · personnalisé ----------
+const rot = cal.rotation;
+if (rot) {
+  const pattern = rot.pattern, queues = Object.fromEntries(pattern.map(f => [f, cal.posts.filter(p => format(p) === f)]));
+  let r = `# Rotación de publicaciones (generada por \`brand/build.mjs\`)\n\nUna publicación cada ${rot.everyDays} días, rotando **${pattern.join(' → ')}**, desde ${rot.start}. Cambia \`rotation\` en \`calendar.json\` para ajustar el inicio o el orden. Cada formato consume sus contenidos por orden; si un formato se agota, la rotación sigue con los demás.\n\n| Fecha | Formato | Contenido | Archivos |\n|---|---|---|---|\n`;
+  const d = new Date(rot.start + 'T12:00:00');
+  for (let i = 0, k = 0; k < cal.posts.length && i < 400; i++) {
+    const f = pattern[i % pattern.length]; const p = queues[f].shift(); if (!p) { if (pattern.every(x => !queues[x].length)) break; continue; }
+    const iso = d.toISOString().slice(0, 10);
+    const files = built[p.id];
+    r += `| ${days[d.getDay()]} ${iso} | ${f} | ${p.title.replace(/\*/g, '')} (\`${p.id}\`) | ${files ? (files.length > 1 ? `\`brand/out/${stem(p)}/\` (${files.length} diapositivas)` : `\`brand/${files[0]}\``) : '⏳ falta la foto'} |\n`;
+    d.setDate(d.getDate() + rot.everyDays); k++;
+  }
+  writeFileSync(path.join(dir, 'ROTACION.md'), r);
+}
 await browser.close();
-console.log('OK', cal.posts.length, 'visuels');
+console.log('OK', cal.posts.length, 'publicaciones');

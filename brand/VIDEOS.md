@@ -81,6 +81,16 @@ Règle de ton : tutoiement, phrases courtes, un seul message, appel à l'action 
 
 ---
 
+## Jours et heures de publication suggérés (à tester)
+Les études sont partagées pour les Reels, donc on teste un créneau différent chaque semaine et on garde le meilleur (statistiques du Reel : vues, temps de visionnage, partages, enregistrements).
+
+| Semaine | Jour et heure (Espagne) | Pourquoi |
+|---|---|---|
+| 1 | mar 1 dic, 14:00 | Début de semaine, après le déjeuner (dirigeants de pyme) |
+| 2 | jue 10 dic, 19:30 | Ton humoristique de Noël, public plus détendu le soir |
+| 3 | lun 21 dic, 15:00 | Dernier jour « ouvré » avant les fêtes ; la plupart des études placent le lundi parmi les bons jours |
+| 4 | dom 27 dic, 19:00 | Public en vacances, contenu léger de bilan et de résolutions |
+
 ## Réglages ElevenLabs (à tester, les options peuvent varier)
 - Choisir une voix **espagnol d'Espagne**, naturelle et chaleureuse ; la même pour les 4 vidéos (cohérence de marque).
 - Régler la stabilité à un niveau moyen ; plus bas = plus expressif (utile pour la lettre à Papá Noel, plus haut pour la semaine 1).

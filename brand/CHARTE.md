@@ -29,9 +29,17 @@ Règles : texte **encre** sur orange et crème, **blanc** sur sombre/bleu/violet
 
 ## 4. Format & mise en page
 - 1080 × 1350 px (4:5), marge 72 px. Structure fixe : **en-tête** (logo + pilier) → **titre** → **sous-titre** → **éléments** → **CTA** → **pied** (`kndigital.es` + `@kndigia`).
-- 3 thèmes : `dark` (nuit + lueurs), `cream` (crème, accent coloré), `color` (aplat bleu / violet / orange / rose / vert). Alterner pour que la grille reste rythmée (jamais deux thèmes identiques d'affilée).
+- 4 thèmes : `photo` (voir §4 bis), `dark` (nuit + lueurs), `cream` (crème, accent coloré), `color` (aplat bleu / violet / orange / rose / vert). Alterner pour que la grille reste rythmée (jamais deux thèmes identiques d'affilée).
 - 5 layouts d'éléments : `steps` (cartes numérotées), `flow` (étapes en pastilles), `bubbles` (bulles de dialogue), `checks` (puces ✓), `none`.
 - Un **seul** CTA par visuel : « Reserva tu llamada gratuita → ». Pas d'offre Black Friday (terminée le 27/11/2026).
+
+## 4 bis. Thème `photo` (situations humaines · nomades digitaux)
+Inspiré de tes meilleurs posts (« Libera tiempo productivo », « Menos tareas repetitivas ») :
+- Photo plein cadre 4:5, cadre dégradé KN de 12 px sur tout le pourtour, logo + tag en haut.
+- Titre dans un **panneau sombre arrondi** à liseré dégradé, en bas ; Oswald MAJUSCULES blanc, mot accentué en dégradé KN ; sous-titre DM Sans blanc.
+- Texte **toujours ajouté par le code**, jamais généré dans l'image (l'IA déforme les mots).
+- Photos : IA, style réaliste, golden hour, Alicante (terrasse, plage, vieille ville, Explanada, coworking), **aucun texte ni logo dans l'image**, sujet dans les 2/3 supérieurs, tiers inférieur calme. Fichiers en `brand/photos/` (≥ 1080×1350), nommés comme dans `calendar.json` (`photo`).
+- Activer l'étiquette « Contenu IA » d'Instagram pour ces visuels.
 
 ## 5. Rythme éditorial
 - 1 publication **tous les 2 jours**.

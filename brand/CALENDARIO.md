@@ -128,3 +128,101 @@ Reserva tu llamada gratuita y llega a enero con un plan claro de qué automatiza
 
 ---
 
+## 2026-12-15 · 12:30 · Libertad (⏳ photo à ajouter : `brand/photos/01-terraza.jpg`)
+
+**Légende :**
+
+Trabajar con vistas al mar no debería significar trabajar más. ☀️
+
+Automatizamos las tareas digitales repetitivas de tu negocio (correos, citas, seguimiento de clientes) para que tú decidas dónde y cuándo trabajar.
+
+Cuéntanos qué te quita tiempo (link en bio).
+
+#KNDigital #InteligenciaArtificial #Automatización #PYMES #Alicante #TransformaciónDigital #IAparaNegocios
+
+---
+
+## 2026-12-17 · 12:30 · Atención 24/7 (⏳ photo à ajouter : `brand/photos/02-hamaca.jpg`)
+
+**Légende :**
+
+Cierra el portátil. Tu negocio sigue respondiendo. 🌅
+
+Un asistente de IA atiende a tus clientes a cualquier hora, resuelve lo habitual y te avisa cuando hace falta una persona.
+
+¿Lo vemos con tu caso? Escríbenos (link en bio).
+
+#KNDigital #InteligenciaArtificial #Automatización #PYMES #Alicante #TransformaciónDigital #IAparaNegocios
+
+---
+
+## 2026-12-19 · 12:30 · Ventas (⏳ photo à ajouter : `brand/photos/03-cafe.jpg`)
+
+**Légende :**
+
+Un café, el móvil y todos tus contactos bajo control. ☕
+
+Con un CRM conectado a IA, cada lead se capta, se clasifica y recibe seguimiento sin que tengas que perseguirlo.
+
+Reserva tu llamada gratuita (link en bio).
+
+#KNDigital #InteligenciaArtificial #Automatización #PYMES #Alicante #TransformaciónDigital #IAparaNegocios
+
+---
+
+## 2026-12-21 · 12:30 · Idiomas (⏳ photo à ajouter : `brand/photos/04-coworking.jpg`)
+
+**Légende :**
+
+Alicante es punto de encuentro de equipos y clientes de medio mundo. 🌍
+
+Construimos soluciones de IA que atienden en español, français y English, para que ningún cliente se quede sin respuesta por el idioma.
+
+Hablemos (link en bio).
+
+#KNDigital #InteligenciaArtificial #Automatización #PYMES #Alicante #TransformaciónDigital #IAparaNegocios
+
+---
+
+## 2026-12-23 · 12:30 · Método (⏳ photo à ajouter : `brand/photos/05-cuaderno.jpg`)
+
+**Légende :**
+
+Una hoja, un boli y tu forma de trabajar dibujada paso a paso. ✍️
+
+Así empezamos: auditar, optimizar y solo entonces automatizar.
+
+¿Empezamos por tu proceso? (link en bio)
+
+#KNDigital #InteligenciaArtificial #Automatización #PYMES #Alicante #TransformaciónDigital #IAparaNegocios
+
+---
+
+## 2026-12-25 · 11:00 · Navidad (⏳ photo à ajouter : `brand/photos/06-navidad.jpg`)
+
+**Légende :**
+
+Feliz Navidad desde Alicante. 🎄
+
+Gracias a todas las personas y empresas que confían en KN Digital. Os deseamos unas fiestas llenas de buena compañía (y de menos tareas repetitivas).
+
+Nos vemos en 2027.
+
+#KNDigital #InteligenciaArtificial #Automatización #PYMES #Alicante #TransformaciónDigital #IAparaNegocios
+
+---
+
+## 2026-12-27 · 19:00 · 2027 (⏳ photo à ajouter : `brand/photos/07-explanada.jpg`)
+
+**Légende :**
+
+El mejor momento para planificar el año es antes de que empiece. ✨
+
+Reserva tu llamada gratuita y llega a enero con un plan claro de qué automatizar.
+
+👉 kndigital.es (link en bio)
+
+#KNDigital #InteligenciaArtificial #Automatización #PYMES #Alicante #TransformaciónDigital #IAparaNegocios
+
+---
+

@@ -1,6 +1,6 @@
 // Génère les visuels Instagram (PNG 1080×1350) + CALENDRIER.md depuis brand/calendar.json
 // Usage: node brand/build.mjs   (nécessite playwright, déjà installé dans l'environnement)
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
@@ -34,9 +34,10 @@ function items(p) {
 function page(p) {
   const cls = [`post`, `t-${p.theme}`, p.color ? `c-${p.color}` : '', p.accent ? `a-${p.accent}` : ''].join(' ');
   const logo = '../assets/kn-logo.png';
+  const style = p.theme === 'photo' ? ` style="--photo:url('photos/${p.photo}')"` : '';
   return `<!doctype html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="../brand.css"></head><body>
-<div class="${cls}">
-  <div class="motif ${p.motif || 'a'}"><i></i><i></i><i></i></div>
+<div class="${cls}"${style}>
+  ${p.theme === 'photo' ? '' : `<div class="motif ${p.motif || 'a'}"><i></i><i></i><i></i></div>`}
   <div class="top"><div class="brand"><img src="${logo}" alt=""><b>Digital</b></div><div class="tag">${esc(p.pillar)}</div></div>
   <div class="main">
     <h1 ${p.size ? `style="--size:${p.size}px"` : ''}>${title(p.title)}</h1>
@@ -53,6 +54,7 @@ const ctx = await browser.newContext({ viewport: { width: 1080, height: 1350 }, 
 const days = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'];
 let md = `# Calendario editorial · KN Digital (generado por \`brand/build.mjs\`)\n\n1 publicación cada 2 días · formato 1080×1350 (4:5). Horas = sugerencia a validar con tus estadísticas de Instagram.\n\n`;
 for (const p of cal.posts) {
+  if (p.theme === 'photo' && !existsSync(path.join(dir, 'photos', p.photo))) { console.warn('⏭  photo manquante, post ignoré:', p.id, '→ brand/photos/' + p.photo); md += `## ${p.date} · ${p.time} · ${p.pillar} (⏳ photo à ajouter : \`brand/photos/${p.photo}\`)\n\n**Légende :**\n\n${p.caption}\n\n${cal.hashtags}\n\n---\n\n`; continue; }
   const f = path.join(dir, 'html', `${p.date}-${p.id}.html`);
   writeFileSync(f, page(p));
   const pg = await ctx.newPage();

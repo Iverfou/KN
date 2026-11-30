@@ -108,3 +108,18 @@ h1 em{font-style:normal}
 .foot .site{font-size:34px;letter-spacing:.02em}
 .foot{padding-bottom:6px}
 .foot .loc{opacity:.75;font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:22px;margin-bottom:6px}
+
+/* ---------- Thème photo (situations humaines / nomades digitaux) ----------
+   Inspiré des meilleurs posts existants : photo plein cadre, panneau sombre arrondi
+   avec liseré dégradé KN, titre Oswald en majuscules, sous-titre blanc. */
+.t-photo{background:var(--night) var(--photo) center/cover no-repeat;color:#fff}
+.t-photo::before{height:auto;inset:0;background:var(--kn-gradient);z-index:5;border-radius:0;
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;padding:12px}
+.t-photo::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(13,11,20,.5) 0%,rgba(13,11,20,0) 20%,rgba(13,11,20,0) 55%,rgba(13,11,20,.45) 100%)}
+.t-photo .tag{color:#fff;background:rgba(13,11,20,.4)}
+.t-photo .main{flex:none;margin-top:auto;justify-content:flex-start;gap:22px;padding:40px 44px;border-radius:34px;background:rgba(13,11,20,.8);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.t-photo .main::before{content:"";position:absolute;inset:0;border-radius:34px;padding:4px;background:var(--kn-gradient);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.t-photo h1 em{background:var(--kn-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;filter:brightness(1.25)}
+.t-photo .sub{color:#efe9f7;font-size:34px}
+.t-photo .cta{background:var(--kn-gradient);color:#fff;box-shadow:none;margin-top:6px}
+.t-photo .foot{color:#fff;margin-top:26px;padding:0 6px 6px}

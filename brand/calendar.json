@@ -1,0 +1,65 @@
+{
+  "_info": "Calendrier éditorial KN Digital. 1 publication tous les 2 jours. Modifier ce fichier puis lancer: node brand/build.mjs",
+  "handle": "@kndigia",
+  "site": "kndigital.es",
+  "posts": [
+    {
+      "id": "01-auditar", "date": "2026-12-01", "time": "12:30", "pillar": "Método", "theme": "dark", "motif": "a",
+      "title": "Primero *audita*, después automatiza",
+      "sub": "El error más común: elegir la herramienta antes de entender el proceso.",
+      "layout": "steps",
+      "items": [["Auditar", "Mapeamos cómo trabajas hoy"], ["Optimizar", "Quitamos lo que sobra"], ["Automatizar", "La IA hace lo repetitivo"]],
+      "caption": "Antes de automatizar, hay que entender. 🧭\n\nLa mayoría de proyectos de automatización fallan por empezar por la herramienta. Nosotros empezamos por tu forma de trabajar:\n\n1️⃣ Auditar: mapeamos tus procesos reales.\n2️⃣ Optimizar: eliminamos lo que sobra.\n3️⃣ Automatizar: dejamos que la IA haga lo repetitivo.\n\n¿Quieres saber por dónde empezar en tu pyme? Reserva tu llamada gratuita (link en bio)."
+    },
+    {
+      "id": "02-atencion-24-7", "size": 104, "date": "2026-12-03", "time": "12:30", "pillar": "Servicio", "theme": "cream", "accent": "green", "motif": "b",
+      "title": "Tu negocio *responde* aunque estés cerrado",
+      "sub": "Asistente de IA para atención al cliente, por voz y por texto.",
+      "layout": "steps",
+      "items": [["Respuesta inmediata", ""], ["Preguntas frecuentes resueltas", ""], ["Pasa a una persona si hace falta", ""]],
+      "caption": "¿Cuántas consultas llegan cuando tu equipo ya se ha ido a casa? 🌙\n\nUn asistente de IA atiende a tus clientes a cualquier hora, resuelve las preguntas habituales y pasa el testigo a una persona cuando la conversación lo necesita.\n\nMás atención, menos interrupciones. Escríbenos y lo vemos con tu caso (link en bio)."
+    },
+    {
+      "id": "03-llamada-gratuita", "date": "2026-12-05", "time": "11:00", "pillar": "Oferta", "theme": "color", "color": "blue", "motif": "c",
+      "title": "Una llamada. *Cero* compromiso.",
+      "sub": "Cuéntanos cómo trabajas y te decimos, sin rodeos, qué puedes automatizar ya.",
+      "layout": "checks",
+      "items": ["Gratuita", "Sin compromiso", "ES · FR · EN"],
+      "cta": "Reserva tu llamada gratuita",
+      "caption": "Una llamada gratuita para ver qué puedes automatizar en tu negocio. 📞\n\nSin compromiso y sin jerga: nos cuentas cómo trabajas y te decimos con claridad dónde la IA te ahorra tiempo.\n\nPuedes escribirnos en español, français o English.\n👉 Reserva en kndigital.es (link en bio)."
+    },
+    {
+      "id": "04-tres-senales", "date": "2026-12-07", "time": "12:30", "pillar": "Diagnóstico", "theme": "color", "color": "orange", "motif": "a",
+      "title": "3 señales de que *necesitas* automatizar",
+      "sub": "Si te suena alguna, hay tiempo que recuperar.",
+      "layout": "steps",
+      "items": [["Copias datos de un sitio a otro cada día", ""], ["Correos y citas se te acumulan", ""], ["Nadie sabe en qué punto está cada cliente", ""]],
+      "caption": "¿Te suena alguna? 👀\n\n1. Copias datos de un sitio a otro cada día.\n2. Los correos y las citas se te acumulan.\n3. Nadie sabe en qué punto está cada cliente.\n\nSon señales clásicas de procesos que piden automatización. Guarda este post y revisa tu semana. ¿Cuántas marcas?"
+    },
+    {
+      "id": "05-leads", "date": "2026-12-09", "time": "12:30", "pillar": "Ventas", "theme": "dark", "motif": "b",
+      "title": "Un lead sin *seguimiento* es una venta perdida",
+      "sub": "CRM + IA: captamos, clasificamos y respondemos a tus contactos en el momento.",
+      "layout": "flow",
+      "items": ["Captar", "Cualificar", "Seguir"],
+      "caption": "Los contactos que no se atienden a tiempo se enfrían. ❄️\n\nCon un CRM conectado a IA, cada lead se capta, se clasifica y recibe respuesta al momento, y tú sabes en todo momento en qué punto está.\n\nMenos contactos perdidos, más conversaciones útiles. ¿Hablamos de tu embudo? (link en bio)"
+    },
+    {
+      "id": "06-tu-idioma", "date": "2026-12-11", "time": "12:30", "pillar": "Cercanía", "theme": "cream", "accent": "purple", "motif": "c",
+      "title": "Hablamos *tu idioma*",
+      "sub": "Consultoría de IA desde Alicante para pymes que trabajan en español, francés e inglés.",
+      "layout": "bubbles",
+      "items": ["Hola", "Bonjour", "Hello"],
+      "caption": "Hola · Bonjour · Hello 🌍\n\nDesde Alicante acompañamos a pymes que trabajan en varios idiomas: te atendemos en español, français o English, y construimos soluciones de IA que también atienden a tus clientes en su idioma.\n\nCuéntanos tu caso (link en bio)."
+    },
+    {
+      "id": "07-2027", "date": "2026-12-13", "time": "19:00", "pillar": "Cierre de año", "theme": "color", "color": "purple", "motif": "b",
+      "title": "Empieza 2027 con procesos que *trabajan solos*",
+      "sub": "Reserva tu llamada gratuita y llega a enero con un plan claro.",
+      "layout": "none",
+      "cta": "Reserva tu llamada gratuita",
+      "caption": "El mejor momento para ordenar el año que viene es antes de que empiece. ✨\n\nReserva tu llamada gratuita y llega a enero con un plan claro de qué automatizar y por dónde empezar.\n\n👉 kndigital.es (link en bio)"
+    }
+  ],
+  "hashtags": "#KNDigital #InteligenciaArtificial #Automatización #PYMES #Alicante #TransformaciónDigital #IAparaNegocios"
+}

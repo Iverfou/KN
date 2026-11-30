@@ -1,0 +1,6 @@
+# KN Digital
+
+Landing statique (`index.html`) + production de contenu Instagram.
+
+## Règle : contenu Instagram
+Toute publication Instagram / visuel de réseaux sociaux de KN Digital DOIT suivre la charte `brand/CHARTE.md` (couleurs, polices Oswald + DM Sans, logo, format 1080×1350, rythme 1 post tous les 2 jours, espagnol par défaut). Ne pas inventer un autre style. Pour produire : éditer `brand/calendar.json` puis `node brand/build.mjs`. Ne pas reprendre l'offre Black Friday (terminée le 27/11/2026).

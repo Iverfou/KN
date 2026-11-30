@@ -150,7 +150,8 @@
       "sub": "Reserva tu llamada gratuita y llega a enero con un plan claro.",
       "layout": "none",
       "cta": "Reserva tu llamada gratuita",
-      "caption": "El mejor momento para ordenar el año que viene es antes de que empiece. ✨\n\nReserva tu llamada gratuita y llega a enero con un plan claro de qué automatizar y por dónde empezar.\n\n👉 kndigital.es (link en bio)"
+      "caption": "El mejor momento para ordenar el año que viene es antes de que empiece. ✨\n\nReserva tu llamada gratuita y llega a enero con un plan claro de qué automatizar y por dónde empezar.\n\n👉 kndigital.es (link en bio)",
+      "seasonal": true
     },
     {
       "id": "08-nomada-terraza",
@@ -222,7 +223,8 @@
       "title": "Feliz Navidad desde Alicante",
       "sub": "Gracias por confiar en KN Digital este año.",
       "layout": "none",
-      "caption": "Feliz Navidad desde Alicante. 🎄\n\nGracias a todas las personas y empresas que confían en KN Digital. Os deseamos unas fiestas llenas de buena compañía (y de menos tareas repetitivas).\n\nNos vemos en 2027."
+      "caption": "Feliz Navidad desde Alicante. 🎄\n\nGracias a todas las personas y empresas que confían en KN Digital. Os deseamos unas fiestas llenas de buena compañía (y de menos tareas repetitivas).\n\nNos vemos en 2027.",
+      "seasonal": true
     },
     {
       "id": "14-2027-explanada",
@@ -235,7 +237,8 @@
       "sub": "Reserva tu llamada gratuita y empieza 2027 con un plan claro.",
       "layout": "none",
       "cta": "Reserva tu llamada gratuita",
-      "caption": "El mejor momento para planificar el año es antes de que empiece. ✨\n\nReserva tu llamada gratuita y llega a enero con un plan claro de qué automatizar.\n\n👉 kndigital.es (link en bio)"
+      "caption": "El mejor momento para planificar el año es antes de que empiece. ✨\n\nReserva tu llamada gratuita y llega a enero con un plan claro de qué automatizar.\n\n👉 kndigital.es (link en bio)",
+      "seasonal": true
     },
     {
       "id": "c1-cinco-tareas",

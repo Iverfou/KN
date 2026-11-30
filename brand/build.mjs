@@ -132,16 +132,18 @@ writeFileSync(path.join(dir, 'CALENDARIO.md'), md);
 // ---------- Rotation carrousel · texte · personnalisé ----------
 const rot = cal.rotation;
 if (rot) {
-  const pattern = rot.pattern, queues = Object.fromEntries(pattern.map(f => [f, cal.posts.filter(p => format(p) === f)]));
+  const pattern = rot.pattern, queues = Object.fromEntries(pattern.map(f => [f, cal.posts.filter(p => format(p) === f && !p.seasonal)])), fixed = cal.posts.filter(p => p.seasonal);
   let r = `# Rotación de publicaciones (generada por \`brand/build.mjs\`)\n\nUna publicación cada ${rot.everyDays} días, rotando **${pattern.join(' → ')}**, desde ${rot.start}. Cambia \`rotation\` en \`calendar.json\` para ajustar el inicio o el orden. Cada formato consume sus contenidos por orden; si un formato se agota, la rotación sigue con los demás.\n\n| Fecha | Formato | Contenido | Archivos |\n|---|---|---|---|\n`;
   const d = new Date(rot.start + 'T12:00:00');
-  for (let i = 0, k = 0; k < cal.posts.length && i < 400; i++) {
+  for (let i = 0, k = 0; k < cal.posts.length - fixed.length && i < 400; i++) {
     const f = pattern[i % pattern.length]; const p = queues[f].shift(); if (!p) { if (pattern.every(x => !queues[x].length)) break; continue; }
     const iso = d.toISOString().slice(0, 10);
     const files = built[p.id];
     r += `| ${days[d.getDay()]} ${iso} | ${f} | ${p.title.replace(/\*/g, '')} (\`${p.id}\`) | ${files ? (files.length > 1 ? `\`brand/out/${stem(p)}/\` (${files.length} diapositivas)` : `\`brand/${files[0]}\``) : '⏳ falta la foto'} |\n`;
     d.setDate(d.getDate() + rot.everyDays); k++;
   }
+  r += `\n## Publicaciones de temporada (fecha fija, fuera de la rotación)\n\n| Fecha | Formato | Contenido | Archivos |\n|---|---|---|---|\n`;
+  for (const p of fixed.sort((a, b) => a.date.localeCompare(b.date))) { const files = built[p.id]; r += `| ${p.date} | ${format(p)} | ${p.title.replace(/\*/g, '')} (\`${p.id}\`) | ${files ? `\`brand/${files[0]}\`` : '⏳ falta la foto'} |\n`; }
   writeFileSync(path.join(dir, 'ROTACION.md'), r);
 }
 await browser.close();

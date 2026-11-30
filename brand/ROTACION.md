@@ -19,6 +19,11 @@ Una publicación cada 2 días, rotando **carrusel → texto → personalizado**,
 | sáb 2026-12-26 | texto | Un lead sin seguimiento es una venta perdida (`05-leads`) | `brand/out/2026-12-09-05-leads.png` |
 | lun 2026-12-28 | personalizado | Dibuja tu proceso (`12-proceso-cuaderno`) | ⏳ falta la foto |
 | mié 2026-12-30 | texto | Hablamos tu idioma (`06-tu-idioma`) | `brand/out/2026-12-11-06-tu-idioma.png` |
-| vie 2027-01-01 | personalizado | Feliz Navidad desde Alicante (`13-navidad`) | ⏳ falta la foto |
-| dom 2027-01-03 | texto | Empieza 2027 con procesos que trabajan solos (`07-2027`) | `brand/out/2026-12-13-07-2027.png` |
-| mar 2027-01-05 | personalizado | Empieza 2027 sin rutinas (`14-2027-explanada`) | ⏳ falta la foto |
+
+## Publicaciones de temporada (fecha fija, fuera de la rotación)
+
+| Fecha | Formato | Contenido | Archivos |
+|---|---|---|---|
+| 2026-12-13 | texto | Empieza 2027 con procesos que trabajan solos (`07-2027`) | `brand/out/2026-12-13-07-2027.png` |
+| 2026-12-25 | personalizado | Feliz Navidad desde Alicante (`13-navidad`) | ⏳ falta la foto |
+| 2026-12-27 | personalizado | Empieza 2027 sin rutinas (`14-2027-explanada`) | ⏳ falta la foto |

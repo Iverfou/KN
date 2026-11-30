@@ -227,9 +227,9 @@ Reserva tu llamada gratuita y llega a enero con un plan claro de qué automatiza
 ---
 
 ## CARRUSEL · Guía · `c1-cinco-tareas`
-![](out/c1-cinco-tareas/01.png) ![](out/c1-cinco-tareas/02.png) ![](out/c1-cinco-tareas/03.png) ![](out/c1-cinco-tareas/04.png) ![](out/c1-cinco-tareas/05.png) ![](out/c1-cinco-tareas/06.png) ![](out/c1-cinco-tareas/07.png)
+![](out/c1-cinco-tareas/01.png) ![](out/c1-cinco-tareas/02.png) ![](out/c1-cinco-tareas/03.png) ![](out/c1-cinco-tareas/04.png) ![](out/c1-cinco-tareas/05.png) ![](out/c1-cinco-tareas/06.png) ![](out/c1-cinco-tareas/07.png) ![](out/c1-cinco-tareas/08.png)
 
-**Diapositivas:** `brand/out/c1-cinco-tareas/01.png … 07.png` (publicar en este orden)
+**Diapositivas:** `brand/out/c1-cinco-tareas/01.png … 08.png` (publicar en este orden)
 
 **Leyenda:**
 
@@ -248,9 +248,9 @@ Guarda el carrusel y cuenta cuántas haces tú. ¿Cuál te quita más tiempo? Cu
 ---
 
 ## CARRUSEL · Método · `c2-auditoria-4-pasos`
-![](out/c2-auditoria-4-pasos/01.png) ![](out/c2-auditoria-4-pasos/02.png) ![](out/c2-auditoria-4-pasos/03.png) ![](out/c2-auditoria-4-pasos/04.png) ![](out/c2-auditoria-4-pasos/05.png) ![](out/c2-auditoria-4-pasos/06.png)
+![](out/c2-auditoria-4-pasos/01.png) ![](out/c2-auditoria-4-pasos/02.png) ![](out/c2-auditoria-4-pasos/03.png) ![](out/c2-auditoria-4-pasos/04.png) ![](out/c2-auditoria-4-pasos/05.png) ![](out/c2-auditoria-4-pasos/06.png) ![](out/c2-auditoria-4-pasos/07.png)
 
-**Diapositivas:** `brand/out/c2-auditoria-4-pasos/01.png … 06.png` (publicar en este orden)
+**Diapositivas:** `brand/out/c2-auditoria-4-pasos/01.png … 07.png` (publicar en este orden)
 
 **Leyenda:**
 
@@ -269,9 +269,9 @@ Guárdalo para tu próxima revisión de procesos. ¿Lo hacemos juntos? (link en 
 ---
 
 ## CARRUSEL · Inmigración · `c3-despachos-senales`
-![](out/c3-despachos-senales/01.png) ![](out/c3-despachos-senales/02.png) ![](out/c3-despachos-senales/03.png) ![](out/c3-despachos-senales/04.png) ![](out/c3-despachos-senales/05.png) ![](out/c3-despachos-senales/06.png)
+![](out/c3-despachos-senales/01.png) ![](out/c3-despachos-senales/02.png) ![](out/c3-despachos-senales/03.png) ![](out/c3-despachos-senales/04.png) ![](out/c3-despachos-senales/05.png) ![](out/c3-despachos-senales/06.png) ![](out/c3-despachos-senales/07.png)
 
-**Diapositivas:** `brand/out/c3-despachos-senales/01.png … 06.png` (publicar en este orden)
+**Diapositivas:** `brand/out/c3-despachos-senales/01.png … 07.png` (publicar en este orden)
 
 **Leyenda:**
 
@@ -290,9 +290,9 @@ Si te suenan, hablemos: llamada gratuita (link en bio).
 ---
 
 ## CARRUSEL · Hoteles · `c4-hoteles-senales`
-![](out/c4-hoteles-senales/01.png) ![](out/c4-hoteles-senales/02.png) ![](out/c4-hoteles-senales/03.png) ![](out/c4-hoteles-senales/04.png) ![](out/c4-hoteles-senales/05.png) ![](out/c4-hoteles-senales/06.png)
+![](out/c4-hoteles-senales/01.png) ![](out/c4-hoteles-senales/02.png) ![](out/c4-hoteles-senales/03.png) ![](out/c4-hoteles-senales/04.png) ![](out/c4-hoteles-senales/05.png) ![](out/c4-hoteles-senales/06.png) ![](out/c4-hoteles-senales/07.png)
 
-**Diapositivas:** `brand/out/c4-hoteles-senales/01.png … 06.png` (publicar en este orden)
+**Diapositivas:** `brand/out/c4-hoteles-senales/01.png … 07.png` (publicar en este orden)
 
 **Leyenda:**
 

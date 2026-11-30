@@ -247,27 +247,37 @@
       "theme": "dark",
       "motif": "a",
       "title": "5 tareas que tu pyme debería *automatizar* ya",
-      "sub": "Guarda este carrusel y marca cuántas haces a mano.",
+      "sub": "Guarda este carrusel: cada paso trae un ejemplo y cómo empezar.",
       "slides": [
         {
           "title": "Responder siempre *lo mismo*",
-          "text": "Preguntas frecuentes por correo, WhatsApp o web: un asistente de IA las contesta al momento."
+          "text": "Si contestas la misma pregunta una y otra vez, es una tarea ideal para automatizar.",
+          "example": "Una clínica recibe a diario «¿tenéis cita esta semana?». Un asistente de IA responde con los huecos libres.",
+          "tip": "Haz una lista de tus 5 preguntas más repetidas: ese es el guion del asistente."
         },
         {
           "title": "Agendar *citas*",
-          "text": "Que el cliente reserve solo y reciba recordatorios, sin ida y vuelta de mensajes."
+          "text": "Cada mensaje de ida y vuelta para fijar una hora es tiempo perdido. Una reserva online lo evita.",
+          "example": "Un fisioterapeuta comparte un enlace: el cliente elige su hueco y recibe un recordatorio automático.",
+          "tip": "Activa un recordatorio 24 h antes de cada cita: ayuda a reducir los plantones."
         },
         {
           "title": "Copiar datos de *un sitio a otro*",
-          "text": "Formularios, correos y hojas de cálculo conectados: se acabó teclear dos veces."
+          "text": "Cada dato que tecleas dos veces es tiempo perdido y un riesgo de error.",
+          "example": "Un formulario web crea el cliente en tu CRM y envía el correo de bienvenida, sin tocar nada.",
+          "tip": "Busca el dato que más copias y conecta solo esos dos sistemas."
         },
         {
           "title": "Seguir a *cada lead*",
-          "text": "Cada contacto nuevo se registra y recibe seguimiento automático."
+          "text": "Un contacto que no recibe respuesta pronto se enfría.",
+          "example": "Alguien pide presupuesto un viernes por la noche: recibe confirmación al instante y tú, un aviso el lunes.",
+          "tip": "Define 3 estados (nuevo, en conversación, cerrado) y automatiza el paso de uno a otro."
         },
         {
           "title": "Informes y *recordatorios*",
-          "text": "Resúmenes semanales y avisos de plazos sin que nadie tenga que acordarse."
+          "text": "Lo que depende de acordarse acaba olvidándose.",
+          "example": "Cada lunes llega a tu correo un resumen de citas, ventas y tareas pendientes.",
+          "tip": "Elige un informe que hagas a mano cada semana y programa su envío."
         }
       ],
       "endColor": "blue",
@@ -287,19 +297,27 @@
       "slides": [
         {
           "title": "*Mapea* cada paso",
-          "text": "Anota cómo se hace hoy una tarea, de principio a fin, tal como es de verdad."
+          "text": "Describe una tarea tal como se hace hoy, no como debería hacerse.",
+          "example": "Alta de un cliente: formulario, correo, hoja de cálculo, factura y recordatorio.",
+          "tip": "Pide a quien la hace que te la cuente en voz alta mientras tú la anotas."
         },
         {
           "title": "*Mide* el esfuerzo",
-          "text": "Cuánto tiempo lleva, cuántas veces se repite y quién la hace."
+          "text": "Para decidir qué automatizar, necesitas saber qué cuesta más.",
+          "example": "Una tarea de 20 min que se repite 5 veces al día, 20 días al mes, suma unas 33 horas al mes.",
+          "tip": "Anota tiempo, frecuencia y responsable en una tabla de tres columnas."
         },
         {
           "title": "*Simplifica* primero",
-          "text": "Elimina pasos duplicados y esperas antes de pensar en tecnología."
+          "text": "Automatizar un proceso malo solo hace que falle más rápido.",
+          "example": "Si tres personas aprueban lo mismo en cadena, quizá baste con una.",
+          "tip": "Pregúntate de cada paso: ¿qué pasaría si lo quitamos?"
         },
         {
           "title": "*Automatiza* lo que queda",
-          "text": "Ahora sí: ya sabes qué problema resuelve cada herramienta."
+          "text": "Ahora sí: elige la herramienta según el problema, no al revés.",
+          "example": "Un paso repetitivo con reglas claras (copiar datos) es perfecto; uno que exige criterio, no.",
+          "tip": "Empieza por una sola tarea pequeña y mide el resultado antes de seguir."
         }
       ],
       "endColor": "purple",
@@ -320,19 +338,27 @@
       "slides": [
         {
           "title": "Persigues *documentos*",
-          "text": "Correos y WhatsApp para pedir lo mismo una y otra vez a cada cliente."
+          "text": "Pedir lo mismo por correo y WhatsApp consume horas y crea desorden.",
+          "example": "Cada cliente recibe un enlace con la lista de documentos que faltan y un recordatorio automático.",
+          "tip": "Crea una lista estándar de documentos por cada tipo de trámite."
         },
         {
           "title": "Los plazos viven en *la memoria*",
-          "text": "Si depende de que alguien se acuerde, algún día fallará."
+          "text": "Un plazo olvidado puede tener consecuencias graves para el cliente.",
+          "example": "Cada expediente tiene sus fechas clave con aviso automático 30, 15 y 7 días antes.",
+          "tip": "Reúne todas las fechas en un único calendario compartido."
         },
         {
           "title": "Cada cliente pregunta *lo mismo*",
-          "text": "Y a menudo en otro idioma, a cualquier hora."
+          "text": "Las dudas se repiten, llegan a cualquier hora y a menudo en otro idioma.",
+          "example": "Un asistente responde en español, français o English a «¿qué documentos necesito?» y recoge los datos iniciales.",
+          "tip": "Recopila las 10 preguntas más frecuentes de tus clientes."
         },
         {
           "title": "El expediente está *repartido*",
-          "text": "Correo, carpetas, notas y hojas de cálculo: nadie tiene la foto completa."
+          "text": "Si la información está en cinco sitios, nadie tiene la foto completa.",
+          "example": "Un único registro por cliente reúne documentos, mensajes, plazos y estado del trámite.",
+          "tip": "Elige un sitio como fuente de verdad y migra poco a poco."
         }
       ],
       "endColor": "green",
@@ -352,19 +378,27 @@
       "slides": [
         {
           "title": "Respondes *lo mismo* a cada huésped",
-          "text": "Horarios, parking, wifi, desayuno: las mismas preguntas todos los días."
+          "text": "Wifi, parking, desayuno, late check-out: las mismas preguntas cada día.",
+          "example": "Un asistente responde al instante con tu información y deja a recepción las consultas que lo requieren.",
+          "tip": "Lista las 10 preguntas más repetidas de tus huéspedes."
         },
         {
           "title": "Consultas *fuera de horario*",
-          "text": "Quien escribe de noche reserva donde le responden primero."
+          "text": "Quien escribe de noche suele reservar donde le responden antes.",
+          "example": "A las 23:30 un viajero pregunta por disponibilidad y recibe respuesta y enlace de reserva al momento.",
+          "tip": "Activa una respuesta automática con tus tarifas y tu política de cancelación."
         },
         {
-          "title": "El equipo se pasa avisos *por WhatsApp*",
-          "text": "La información se pierde entre turnos."
+          "title": "Los avisos se pasan *por WhatsApp*",
+          "text": "La información se pierde entre turnos.",
+          "example": "Una incidencia (el aire de la 204) se registra una vez y llega a mantenimiento con su estado.",
+          "tip": "Define quién recibe cada tipo de aviso."
         },
         {
           "title": "Huéspedes en *idiomas* que no dominas",
-          "text": "Un asistente de IA responde en español, français o English."
+          "text": "No tener personal para cada idioma no debería frenar una reserva.",
+          "example": "Un huésped escribe en francés: el asistente responde en francés y avisa a recepción si hace falta una persona.",
+          "tip": "Prepara las respuestas clave en tus 3 idiomas principales."
         }
       ],
       "endColor": "blue",

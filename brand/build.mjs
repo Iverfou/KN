@@ -65,23 +65,37 @@ function page(p) {
 
 // ---------- Carrousel : portada + diapositivas numeradas + cierre con CTA ----------
 function slidePages(p) {
-  const n = p.slides.length + 2; // portada + pasos + cierre
+  const recap = p.recap !== false;
+  const n = p.slides.length + 2 + (recap ? 1 : 0); // portada + lecciones + (resumen) + cierre
   const counter = i => `<div class="tag">${String(i).padStart(2, '0')}/${String(n).padStart(2, '0')}</div>`;
   const top = i => `<div class="top"><div class="brand"><img src="${logo}" alt=""><b>Digital</b></div>${counter(i)}</div>`;
   const motif = m => `<div class="motif ${m}"><i></i><i></i><i></i></div>`;
+  const swipe = `<div class="foot"><div class="site">${esc(cal.site)}</div><div class="swipe">Desliza <b>→</b></div></div>`;
   const cover = wrap(`<div class="post t-${p.theme || 'dark'} ${p.color ? 'c-' + p.color : ''} cv">
   ${motif(p.motif || 'a')}${top(1)}
   <div class="main"><div class="tag kicker">${esc(p.pillar)}</div><h1 ${p.size ? `style="--size:${p.size}px"` : ''}>${title(p.title)}</h1>${p.sub ? `<p class="sub">${esc(p.sub)}</p>` : ''}</div>
-  <div class="foot"><div class="site">${esc(cal.site)}</div><div class="swipe">Desliza <b>→</b></div></div></div>`);
+  ${swipe}</div>`);
+  // Cada diapositiva = mini-lección: idea (text) + ejemplo concreto + cómo empezar (tip)
   const steps = p.slides.map((s, i) => wrap(`<div class="post t-cream sl c-${NUMCOL[i % 5]}">
   ${motif(['b', 'c', 'a'][i % 3])}${top(i + 2)}
-  <div class="main"><div class="bignum">${String(i + 1).padStart(2, '0')}</div><h2>${title(s.title)}</h2><p class="body">${esc(s.text)}</p></div>
-  <div class="foot"><div class="site">${esc(cal.site)}</div><div class="swipe">Desliza <b>→</b></div></div></div>`));
+  <div class="main">
+    <div class="lhead"><div class="lnum">${String(i + 1).padStart(2, '0')}</div><h2>${title(s.title)}</h2></div>
+    <p class="body">${esc(s.text)}</p>
+    ${s.example ? `<div class="ex"><b>Ejemplo</b><p>${esc(s.example)}</p></div>` : ''}
+    ${s.tip ? `<div class="tip"><b>Cómo empezar</b><p>${esc(s.tip)}</p></div>` : ''}
+  </div>
+  ${swipe}</div>`));
+  const rec = recap ? [wrap(`<div class="post t-dark sl rc">
+  ${motif('a')}${top(p.slides.length + 2)}
+  <div class="main"><h1 style="--size:104px">${title(p.recapTitle || 'Lo que *te llevas*')}</h1>
+    <ol class="recap">${p.slides.map((s, i) => `<li><i>${i + 1}</i><span>${esc(s.title.replace(/\*/g, ''))}</span></li>`).join('')}</ol>
+    <p class="sub">Guarda este carrusel para consultarlo cuando lo necesites.</p></div>
+  ${swipe}</div>`)] : [];
   const end = wrap(`<div class="post t-color c-${p.endColor || 'blue'} cv end">
   ${motif('c')}${top(n)}
   <div class="main"><h1 style="--size:112px">${title(p.endTitle || 'Cuéntanos *tu caso*')}</h1><p class="sub">${esc(p.endSub || 'Reserva tu llamada gratuita y te decimos, sin rodeos, qué puedes automatizar ya.')}</p><div class="cta">${esc(p.cta || 'Reserva tu llamada gratuita')}</div></div>
   <div class="foot"><div><div class="loc">Consultoría IA · Alicante</div><div class="site">${esc(cal.site)}</div></div><div>${esc(cal.handle)}</div></div></div>`);
-  return [cover, ...steps, end];
+  return [cover, ...steps, ...rec, end];
 }
 
 const browser = await chromium.launch();

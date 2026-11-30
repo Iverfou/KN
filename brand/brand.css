@@ -131,13 +131,29 @@ h1 em{font-style:normal}
 .t-color.cv .tag,.t-dark.cv .tag{color:inherit}
 .swipe{font:700 30px/1 var(--fb);letter-spacing:.12em;text-transform:uppercase;display:flex;align-items:center;gap:14px;padding:18px 28px;border-radius:999px;border:2px solid currentColor;margin-bottom:4px}
 .swipe b{font-size:38px;letter-spacing:0}
-.sl .main{gap:30px;justify-content:center}
-.sl .bignum{font:700 330px/.8 var(--fd);color:var(--nc);letter-spacing:-.02em}
+.sl .main{gap:24px;justify-content:center}
 .sl.c-blue{--nc:var(--blue)} .sl.c-pink{--nc:var(--pink)} .sl.c-orange{--nc:#e87500} .sl.c-green{--nc:var(--green-ink)} .sl.c-purple{--nc:var(--purple)}
-.sl h2{font:700 118px/.98 var(--fd);text-transform:uppercase;color:var(--ink)}
+.lhead{display:flex;align-items:center;gap:26px}
+.lnum{flex:none;width:132px;height:132px;border-radius:34px;display:grid;place-items:center;background:var(--nc);color:#fff;font:700 78px/1 var(--fd)}
+.sl.c-orange .lnum{background:#ff8a00;color:var(--ink)}
+.sl h2{font:700 82px/1 var(--fd);text-transform:uppercase;color:var(--ink)}
 .sl h2 em{font-style:normal;color:var(--nc)}
-.sl .body{font:500 44px/1.38 var(--fb);color:var(--muted);max-width:900px}
+.sl .body{font:500 40px/1.35 var(--fb);color:var(--ink)}
+.ex,.tip{border-radius:26px;padding:26px 32px}
+.ex b,.tip b{display:block;font:800 24px/1 var(--fb);letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.ex p,.tip p{font:500 34px/1.35 var(--fb)}
+.ex{background:#fff;border:2px solid #eadfcf}.ex b{color:var(--nc)}.ex p{color:var(--muted)}
+.tip{background:var(--ink);color:#fff}.tip b{color:#ffd9a0}.tip p{color:#fff}
 .sl .tag{color:var(--muted)}
 .sl .swipe{color:var(--ink)}
+.rc .recap{list-style:none;display:flex;flex-direction:column;gap:18px}
+.rc .recap li{display:flex;align-items:center;gap:22px;font:700 44px/1.1 var(--fd);text-transform:uppercase;letter-spacing:.01em}
+.rc .recap i{font-style:normal;flex:none;width:68px;height:68px;border-radius:20px;display:grid;place-items:center;font:700 38px/1 var(--fd);background:var(--kn-gradient)}
+.rc .sub{font-size:34px}
+.rc .swipe{color:#fff}
 .cv.end .cta{margin-top:10px}
 .sl .motif{opacity:.4}
+.rc .tag{color:var(--muted-dark)}
+.sl .body{font-size:44px}
+.ex p,.tip p{font-size:38px}
+.sl h2{font-size:88px}

@@ -36,6 +36,11 @@ Son las once y media de la noche. Un cliente pregunta por disponibilidad. Tú du
 Propósitos para dos mil veintisiete que sí se cumplen. Uno: dejar de perseguir documentos. Dos: no olvidar ningún plazo. Tres: responder a todos tus clientes, a la hora que sea. No se logran con fuerza de voluntad, sino con un plan. Empieza dos mil veintisiete con una llamada gratuita en ka ene digital punto es.
 ```
 
+## Vidéo 5 · « ¿Todos hablan de IA? Espera. Antes… » (version complète ≈ 22 s)
+```
+¿Todos hablan de inteligencia artificial? ¿Sientes que tienes que usarla ya? Espera. Antes de elegir ninguna herramienta, mira cómo trabaja tu negocio. Mapea tus procesos, mide qué te quita tiempo y automatiza solo lo que tiene sentido. Así la inteligencia artificial ayuda de verdad. Reserva tu llamada gratuita en ka ene digital punto es.
+```
+
 ---
 
 ## Si la prononciation n'est pas bonne (retouches probables)

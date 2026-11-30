@@ -72,3 +72,19 @@ Photorealistic cinematic vertical 9:16. A small team toasting with glasses in a 
 2. Ajouter les textes à l'écran de `VIDEOS.md` (police Oswald / DM Sans, couleurs de la charte) et les sous-titres de la voix.
 3. Fermer sur une carte finale : logo KN + « Reserva tu llamada gratuita · kndigital.es ».
 4. Activer l'étiquette « Contenu IA » d'Instagram.
+
+
+---
+
+## Vidéo 5 · « ¿Todos hablan de IA? Espera. Antes… » (suite de la vidéo déjà publiée)
+Le début (≈ 5 s : femme d'affaires à l'ordinateur, poignée de main sur la terrasse aux palmiers) existe déjà. Garder ces plans, **couper l'écran noir CapCut**, puis ajouter 2 clips :
+
+**Clip A (≈ 8 s) · cartographier**
+```
+Photorealistic cinematic vertical 9:16. The same businesswoman at a bright desk by a window with a Mediterranean view, drawing a simple process flow with colored sticky notes and a pen in a notebook, focused and calm, soft natural light, slow push-in. No readable text, no logos, no subtitles, no spoken dialogue, no music.
+```
+**Clip B (≈ 8 s) · résultat**
+```
+Photorealistic cinematic vertical 9:16. The businesswoman leans back relaxed with a coffee, smiling at a laptop showing a clean organized dashboard, warm golden light on the terrace with palm trees behind, gentle camera drift. No readable text, no logos, no subtitles, no spoken dialogue, no music.
+```
+Fin : carte finale `carta-final.png`. Voix off : voir `ELEVENLABS.md` (vidéo 5). Sous-titres au style de la charte.

@@ -33,13 +33,14 @@ Règles : texte **encre** sur orange et crème, **blanc** sur sombre/bleu/violet
 - 5 layouts d'éléments : `steps` (cartes numérotées), `flow` (étapes en pastilles), `bubbles` (bulles de dialogue), `checks` (puces ✓), `none`.
 - Un **seul** CTA par visuel : « Reserva tu llamada gratuita → ». Pas d'offre Black Friday (terminée le 27/11/2026).
 
-## 4 bis. Thème `photo` (situations humaines · nomades digitaux)
-Inspiré de tes meilleurs posts (« Libera tiempo productivo », « Menos tareas repetitivas ») :
-- Photo plein cadre 4:5, cadre dégradé KN de 12 px sur tout le pourtour, logo + tag en haut.
-- Titre dans un **panneau sombre arrondi** à liseré dégradé, en bas ; Oswald MAJUSCULES blanc, mot accentué en dégradé KN ; sous-titre DM Sans blanc.
-- Texte **toujours ajouté par le code**, jamais généré dans l'image (l'IA déforme les mots).
-- Photos : IA, style réaliste, golden hour, Alicante (terrasse, plage, vieille ville, Explanada, coworking), **aucun texte ni logo dans l'image**, sujet dans les 2/3 supérieurs, tiers inférieur calme. Fichiers en `brand/photos/` (≥ 1080×1350), nommés comme dans `calendar.json` (`photo`).
-- Activer l'étiquette « Contenu IA » d'Instagram pour ces visuels.
+## 4 bis. « Design Foto » (thème `photo` · situations humaines, nomades digitaux)
+Reprend le style de tes posts existants (« Libera tiempo productivo », « Gestiona tus redes con la IA », « Menos tareas repetitivas ») :
+- Photo plein cadre 4:5, liseré **violet → rose → orange** de 10 px sur tout le pourtour, logo KN en haut à gauche (104 px), pas de tag ni de pied de page.
+- Dégradé sombre en bas ; **titre Oswald 700 blanc en MAJUSCULES, 2 lignes (≈138 px)**, aligné à gauche, avec **sous-titre DM Sans blanc** (36 px) dessous. Pas de couleur sur les mots du titre.
+- CTA optionnel : bouton dégradé violet→orange sous le sous-titre.
+- Texte **toujours ajouté par le code**, jamais généré dans l'image (l'IA déforme les mots, comme sur « TENCIÓN AL CLIENTE »).
+- Photos : IA, réalistes, golden hour, Alicante, **sans texte ni logo dans l'image**, sujet dans les 2/3 supérieurs, tiers inférieur calme. Fichiers dans `brand/photos/` (≥ 1080×1350), nommés comme le champ `photo` de `calendar.json`.
+- Activer l'étiquette « Contenu IA » d'Instagram.
 
 ## 5. Rythme éditorial
 - 1 publication **tous les 2 jours**.
